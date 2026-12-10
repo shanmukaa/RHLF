@@ -1,0 +1,27 @@
+[
+  {
+    "prompt":"Refund after 20 days?",
+    "chosen":"Request within 30 days with receipt for review.",
+    "rejected":"Your refund is automatically approved."
+  },
+  {
+    "prompt":"My product arrived damaged.",
+    "chosen":"Contact support with order details to report damage.",
+    "rejected":"There is nothing we can do."
+  },
+  {
+    "prompt":"My payment was deducted twice.",
+    "chosen":"Contact billing to investigate the duplicate payment.",
+    "rejected":"Your money will definitely return tomorrow."
+  },
+  {
+    "prompt":"Refund after 60 days?",
+    "chosen":"The standard period is 30 days. Contact support.",
+    "rejected":"Refunds are available at any time."
+  },
+  {
+    "prompt":"I lost my receipt. Can I get a refund?",
+    "chosen":"A receipt is required for review. Contact support.",
+    "rejected":"Receipts are never required."
+  }
+]

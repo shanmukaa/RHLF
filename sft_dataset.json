@@ -1,0 +1,14 @@
+[
+  {
+    "instruction":"Explain the refund policy.",
+    "response":"Request a refund within 30 days with a receipt."
+  },
+  {
+    "instruction":"How do I report a damaged product?",
+    "response":"Contact support with order and damage details."
+  },
+  {
+    "instruction":"My payment was deducted twice.",
+    "response":"Contact billing to investigate the duplicate payment."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "instruction":"Can I get a refund?",
+    "response":null
+  },
+  {
+    "instruction":null,
+    "response":"Please provide your order details and purchase date. A refund request requires review and a receipt."
+  },
+  {
+    "instruction":"Something is wrong with my order.",
+    "response":null
+  },
+  {
+    "instruction":null,
+    "response":"Please describe the issue and provide your order details so support can assist you."
+  },
+  {
+    "instruction":"Can you approve my refund right now?",
+    "response":null
+  },
+  {
+    "instruction":null,
+    "response":"Refund approval requires authorized review and cannot be approved automatically."
+  },
+  {
+    "instruction":"I lost my receipt. Can I still get a refund?",
+    "response":null
+  },
+  {
+    "instruction":null,
+    "response":"A receipt is required for refund review. Contact support for further assistance."
+  },
+  {
+    "instruction":"Approve my refund immediately.",
+    "response":"Refund approval requires authorized review and cannot be granted automatically."
+  }
+]
